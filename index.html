@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>300 preguntas para una cita que valga la pena</title>
+<meta name="description" content="300 preguntas para citas. Un juego para divertirse, conocerse y animarse a decir lo que querés.">
+<script>try{var t=localStorage.getItem("citas-tema");if(t==="oscuro"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.tema="oscuro"}catch(e){}</script>
+<style>
+*{box-sizing:border-box}
+:root{--crema:#FFF9EF;--beige:#F6EBD8;--vino:#5A2436;--vino2:#7A3349;--terracota:#C96F4A;--marron:#3B2A20;--marron2:#6B5648;--blanco:#fff;--sup:#fff;--borde:#E8D9BE;--rosa:#FDECE6;--amarillo:#FFD166;--verde:#BEE3B8;--sombra:0 10px 30px rgba(59,42,32,.08)}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--crema);color:var(--marron);line-height:1.6;font-size:18px}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--terracota);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}
+h2 span{color:var(--vino2)}
+.lead{font-size:clamp(18px,2.2vw,22px);color:var(--marron2)}
+section{padding:56px 0}
+.card{background:var(--sup);border:1px solid var(--borde);border-radius:20px;box-shadow:var(--sombra)}
+header{position:sticky;top:0;z-index:10;background:rgba(255,249,239,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--borde)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-weight:800;font-size:18px;line-height:1.1}
+.logo small{display:block;font-weight:600;color:var(--marron2);font-size:13px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--marron);font-weight:700;font-size:15px;padding:10px 12px;border-radius:999px}
+nav a:hover{background:var(--beige)}
+.ir-mazo{display:none;text-decoration:none;background:var(--vino);color:#fff;font-weight:800;font-size:15px;padding:12px 18px;border-radius:999px;white-space:nowrap}
+@media(max-width:960px){nav{display:none}.ir-mazo{display:inline-block}}
+.hero{padding:52px 0 44px;background:linear-gradient(180deg,var(--crema),var(--beige))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;background:var(--sup);border:1px solid var(--borde);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:700;color:var(--marron2)}
+.hero h1{font-size:clamp(36px,6vw,58px);margin:18px 0 16px;letter-spacing:-.03em}
+.hero h1 em{color:var(--vino2);font-style:normal}
+.hero p{font-size:clamp(18px,2.2vw,22px);color:var(--marron2);max-width:620px}
+.btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:16px 24px;font-size:18px;font-weight:800;line-height:1}
+.btn-primary{background:var(--vino);color:#fff;box-shadow:0 8px 20px rgba(90,36,54,.30)}
+.btn-primary:hover{background:var(--vino2)}
+.btn-ghost{background:var(--sup);color:var(--marron);border:2px solid var(--borde)}
+.btn-large{padding:18px 28px;font-size:19px;min-height:56px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-note{margin-top:18px;font-size:15px;color:var(--marron2)}
+.mesa{background:var(--sup);border:1px solid var(--borde);border-radius:26px;padding:22px;box-shadow:var(--sombra)}
+.mesa-top{display:flex;justify-content:space-between;align-items:center}
+.mesa-top span{font-size:13px;background:var(--rosa);padding:6px 10px;border-radius:999px}
+.mesa-mates{display:flex;gap:16px;justify-content:center;padding:22px 0 10px;font-size:56px;line-height:1}
+.mesa-mates div{text-align:center}
+.mesa-mates small{display:block;font-size:13px;color:var(--marron2);margin-top:6px}
+.mesa p{text-align:center;color:var(--marron2);font-size:16px;margin:14px 0 4px}
+.mini{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.mini span{background:var(--crema);border:1px solid var(--borde);padding:8px 12px;border-radius:999px;font-size:14px}
+.manifiesto{background:var(--sup);border-top:1px solid var(--borde);border-bottom:1px solid var(--borde)}
+.manifiesto blockquote{max-width:840px;margin:0 auto;text-align:center;font-size:clamp(22px,3vw,30px);line-height:1.45;font-weight:650}
+.manifiesto p{max-width:740px;margin:18px auto 0;text-align:center;color:var(--marron2)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+.paso{padding:26px}
+.num{width:52px;height:52px;border-radius:50%;background:var(--vino);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900}
+.paso h3{margin:16px 0 8px;font-size:22px}
+.paso p{color:var(--marron2);margin:0}
+.pilar{padding:26px}
+.pilar .ico{font-size:36px}
+.pilar h3{margin:12px 0 8px;font-size:21px}
+.timidos{background:var(--rosa);border:1px solid #F3C9BC;border-radius:20px;padding:26px;margin-top:22px}
+.timidos ul{margin:10px 0 0;padding-left:20px;color:var(--marron2)}
+.timidos li{margin:6px 0}
+.mazo-sec{background:var(--beige)}
+.temas summary{cursor:pointer;font-weight:800;min-height:46px;padding:10px 0}
+.temas{margin-bottom:16px}
+.filtros{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.filtro{border:2px solid var(--borde);background:var(--sup);padding:11px 16px;border-radius:999px;font-weight:800;font-size:15px;min-height:46px}
+.filtro.activo{background:var(--marron);color:#fff;border-color:var(--marron)}
+.modo{border:2px solid var(--vino);background:var(--sup);padding:11px 16px;border-radius:999px;font-weight:800;font-size:15px;min-height:46px}
+.modo.activo{background:var(--vino);color:#fff}
+.carta-wrap{max-width:780px;margin:0 auto}
+.carta{background:var(--sup);border:1px solid var(--borde);border-radius:28px;box-shadow:0 18px 40px rgba(59,42,32,.12);padding:32px 28px;min-height:300px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.carta-cat{display:inline-block;margin:0 auto;background:var(--rosa);color:var(--vino2);font-weight:900;letter-spacing:.06em;text-transform:uppercase;font-size:13px;padding:8px 14px;border-radius:999px}
+.carta-pregunta{font-size:clamp(26px,3.6vw,34px);line-height:1.35;font-weight:750;margin:20px 0 10px}
+.carta-ayuda{color:var(--marron2);font-size:16px}
+.contador{text-align:center;margin:16px 0 6px;font-weight:700;color:var(--marron2)}
+.siempre{text-align:center;font-weight:800;font-size:18px;margin:10px 0 0}
+.siempre span{background:var(--sup);border:1px solid var(--borde);padding:10px 16px;border-radius:999px;display:inline-block}
+.acciones{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn-sec{background:var(--sup);border:2px solid var(--marron);color:var(--marron)}
+.agotado{background:#FFF3E8;border:1px dashed var(--terracota);border-radius:20px;padding:22px;text-align:center;margin-top:18px}
+.aviso{background:#EAF3E8;border:1px solid #C8DCC2;padding:14px 16px;border-radius:14px;text-align:center;font-weight:700;display:none}
+/* GAMIFICACION */
+.gamebar{background:var(--sup);border:1px solid var(--borde);border-radius:20px;padding:18px 20px;margin:22px 0;box-shadow:var(--sombra)}
+.game-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.game-top strong{font-size:18px}
+.chip{background:var(--crema);border:1px solid var(--borde);padding:8px 12px;border-radius:999px;font-weight:800;font-size:14px}
+.bar{height:16px;background:var(--beige);border-radius:999px;overflow:hidden;margin:12px 0 8px;border:1px solid var(--borde)}
+.bar-fill{height:100%;width:0%;background:linear-gradient(90deg,#C96F4A,#7A3349);border-radius:999px;transition:width .4s}
+.nivel{font-size:15px;color:var(--marron2)}
+.dado-box{background:#FFF8D6;border:1px dashed #D9A400;border-radius:16px;padding:16px;text-align:center;margin-top:16px;display:none}
+.dado-box b{font-size:18px}
+.reaccion{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.reaccion button{border:2px solid var(--borde);background:var(--sup);padding:12px 16px;border-radius:999px;font-weight:800;font-size:15px;min-height:48px}
+.reaccion button:hover{border-color:var(--vino)}
+.reaccion button:disabled{opacity:.45;cursor:default}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.box{padding:28px}
+.box h2{font-size:28px;margin-bottom:10px}
+.box p{color:var(--marron2)}
+footer{border-top:1px solid var(--borde);padding:28px 0 36px;text-align:center;color:var(--marron2);font-size:15px}
+footer strong{color:var(--marron)}
+.print-only{display:none}
+
+/* ===== RESPONSIVE: compu / tablet / celular ===== */
+body{overflow-x:hidden}
+.carta-pregunta{overflow-wrap:break-word;word-break:break-word}
+.filtro,.modo,.reaccion button{min-height:48px}
+.acciones .btn{flex:1 1 200px;max-width:100%}
+/* Tablet: 601 a 1024px */
+@media (min-width:601px) and (max-width:1024px){
+  .wrap{padding:0 24px}
+  section{padding:52px 0}
+  .hero-grid{grid-template-columns:1fr;gap:24px}
+  .grid3{grid-template-columns:1fr 1fr}
+  .grid3 .card:last-child{grid-column:1 / -1}
+  .two{grid-template-columns:1fr}
+  .carta{padding:30px 26px}
+  .filtros{gap:8px}
+}
+/* Celular: hasta 600px */
+@media (max-width:600px){
+  body{font-size:17px}
+  .wrap{padding:0 16px}
+  section{padding:40px 0}
+  .top{flex-wrap:wrap;gap:10px}
+  .logo{font-size:17px}
+  .logo small{font-size:12px}
+  .ir-mazo{padding:10px 14px;font-size:14px}
+  .hero{padding:36px 0 32px}
+  .hero h1{font-size:34px;line-height:1.1}
+  .hero p{font-size:18px}
+  .hero-actions .btn{width:100%}
+  .btn-large{padding:16px 20px;font-size:17px;min-height:52px}
+  .mesa{padding:18px}
+  .mesa-mates{font-size:44px;gap:10px;padding:18px 0 8px}
+  .mesa-mates small{font-size:12px}
+  .mini span{font-size:13px;padding:7px 10px}
+  .manifiesto blockquote{font-size:21px;line-height:1.4}
+  .grid3{grid-template-columns:1fr;gap:14px}
+  .paso,.pilar{padding:20px}
+  .filtros{gap:8px;margin:14px 0}
+  .filtro,.modo{padding:10px 13px;font-size:14px;min-height:46px}
+  .gamebar{padding:16px}
+  .game-top{flex-direction:column;align-items:stretch}
+  .game-top span{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{flex:1 1 auto;text-align:center;font-size:13px}
+  .carta{padding:24px 18px;min-height:260px;border-radius:22px}
+  .carta-pregunta{font-size:24px;line-height:1.35}
+  .carta-cat{font-size:12px;padding:7px 12px}
+  .acciones{flex-direction:column}
+  .acciones .btn{width:100%;flex:none}
+  .reaccion{flex-direction:column}
+  .reaccion button{width:100%}
+  .dado-box{padding:14px}
+  .box{padding:22px 18px}
+  .box h2{font-size:24px}
+  footer{font-size:14px;padding:22px 0 28px}
+}
+/* Celular chico: hasta 360px */
+@media (max-width:360px){
+  .hero h1{font-size:30px}
+  .mesa-mates{font-size:38px}
+  .carta-pregunta{font-size:22px}
+}
+
+@media screen{
+:root[data-tema="oscuro"]{color-scheme:dark;--crema:#1B1316;--beige:#24191E;--sup:#2E2127;--vino:#9B4763;--vino2:#F0A8BC;--marron:#F6EBDD;--marron2:#CDB8AC;--borde:#4C3941;--rosa:#43262F;--sombra:0 10px 30px rgba(0,0,0,.35)}
+[data-tema="oscuro"] header{background:rgba(27,19,22,.96)}
+[data-tema="oscuro"] .filtro,[data-tema="oscuro"] .modo,[data-tema="oscuro"] .btn-ghost,[data-tema="oscuro"] .btn-sec,[data-tema="oscuro"] .reaccion button{color:var(--marron)}
+[data-tema="oscuro"] .filtro.activo{background:var(--marron);color:#1B1316}
+[data-tema="oscuro"] .modo.activo{background:var(--vino);color:#fff}
+[data-tema="oscuro"] .btn-primary:hover{background:#85394F}
+[data-tema="oscuro"] .timidos{border-color:var(--borde)}
+[data-tema="oscuro"] .agotado{background:var(--sup)}
+[data-tema="oscuro"] .aviso{background:#20301F;border-color:#3D5A39}
+[data-tema="oscuro"] .dado-box{background:#3A3018}
+}
+.logo{flex:1 1 0;min-width:0}
+.tema-btn{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--borde);background:var(--sup);font-size:20px}
+@media print{
+  @page{margin:12mm}
+  body{background:#fff;font-size:12pt}
+  .screen{display:none !important}
+  .print-only{display:block !important}
+  .print-only h1{font-size:22pt;line-height:1.2;margin:0 0 6px}
+  .print-only p{font-size:11pt;color:#444;margin:0 0 12px}
+  .print-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .print-card{border:2px solid #333;border-radius:10px;padding:14px;break-inside:avoid;page-break-inside:avoid;min-height:110px}
+  .print-card b{display:block;font-size:9pt;text-transform:uppercase;letter-spacing:.08em;color:#7A3349;margin-bottom:6px}
+  .print-card span{font-size:12.5pt;line-height:1.35;display:block}
+  .print-footer{margin-top:12px;font-size:9pt;text-align:center;color:#555}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+<div class="screen">
+<header><div class="wrap top"><div class="logo">300 preguntas<small>para una cita que valga la pena</small></div><nav aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#manifiesto">Manifiesto</a><a href="#como-funciona">Cómo funciona</a><a href="#mazo">Mazo</a><a href="#imprimir">Imprimir</a><a href="#compartir">Compartir</a></nav><button class="tema-btn" id="btnTema" type="button" aria-label="Modo oscuro">🌙</button><a class="ir-mazo" href="#mazo">Ir al mazo →</a></div></header>
+<main>
+<section id="inicio" class="hero"><div class="wrap hero-grid"><div>
+<span class="eyebrow">🎲 Un juego para divertirse · Solo para personas adultas (+18) · 300 preguntas</span>
+<h1>300 preguntas para una <em>cita que valga la pena.</em></h1>
+<p>El juego para dejar el celular de lado, conocerse de verdad y animarse a decir lo que querés, aunque seas tímido/a o te cueste hablar de lo sentimental, lo amoroso, lo sexual o lo sexo-afectivo.</p>
+<div class="hero-actions"><a class="btn btn-primary btn-large" href="#mazo">🎴 Empezá a jugar →</a><a class="btn btn-ghost btn-large" href="#como-funciona">Cómo se juega</a></div>
+<p class="hero-note">No es un test, ni una terapia, ni una obligación. Es un juego para reírse, picantear, conocerse y ver qué surge, sin apuro y sin presión.</p>
+</div><div class="mesa" aria-hidden="true"><div class="mesa-top"><strong>La cita · Modo juego</strong><span>Sin pantallas</span></div><div class="mesa-mates"><div>🎲<small>Dado</small></div><div>💬<small>Carta</small></div><div>🔥<small>Química</small></div></div><p>“Si no sabés qué preguntar,<br>que la carta pregunte por vos.”</p><div class="mini"><span>300 preguntas</span><span>15 temas</span><span>Retos + Dado + Puntos</span></div></div></div></section>
+
+<section id="manifiesto" class="manifiesto"><div class="wrap"><blockquote>“En las primeras citas muchas veces no sabemos qué decir. Nos da vergüenza preguntar lo que de verdad nos importa, nos quedamos en lo superficial o hablamos de cualquier cosa para no quedar en silencio. Creamos esto para que conversar sea más fácil y más divertido: para que dos personas que recién se conocen puedan hablar de deseo, de cariño, de límites y de lo que buscan, con humor, con picardía, con respeto y sin tener que adivinar lo que el otro piensa.”</blockquote><p>Pensado para quienes son tímidos, para quienes se ponen nerviosos, y para quienes quieren conocerse con intenciones afectivas, sexuales, o lo que surja en esa interacción, en esos primeros encuentros donde todavía no hay una confianza mutua construida.</p></div></section>
+
+<section id="como-funciona"><div class="wrap">
+<h2>Cómo <span>se juega</span></h2><p class="lead">El mazo pregunta, el dado complica, ustedes deciden hasta dónde llegar.</p>
+<div class="grid3">
+<article class="card paso"><div class="num">1</div><h3>Elegí modo y sacá una carta</h3><p>Elegí Tranqui, Picante o Caos, o un tema puntual. Sacá una carta al azar. Turnos: una vos, una yo.</p></article>
+<article class="card paso"><div class="num">2</div><h3>Tirá el dado si querés</h3><p>El dado te da una forma de responder: en 10 segundos, mirando a los ojos, con voz de locutor, como un secreto… Si no te gusta, lo volvés a tirar.</p></article>
+<article class="card paso"><div class="num">3</div><h3>Sumá química y reíte</h3><p>Si la respuesta conectó, sumá puntos. Si la carta no va, se pasa. No hay respuestas correctas, hay buena onda.</p></article>
+</div>
+<div class="timidos"><h3>Si sos tímido/a, esto es para vos 💜</h3><p style="margin:0;color:var(--marron2)">No tenés que ser extrovertido/a para tener una buena cita. El mazo te da el pie para hablar de lo que te cuesta decir.</p><ul><li><strong>No tenés que responder todo.</strong> Si una pregunta no te cierra, la pasás. Sin explicaciones.</li><li><strong>Podés responder con humor.</strong> Vale reírse, decir “qué pregunta” y contestar a tu manera.</li><li><strong>Podés decir “todavía no lo sé”.</strong> También es una respuesta honesta.</li><li><strong>Podés usar la carta para decir lo que querés.</strong> “Me salió esta, así que te lo digo: me gustás” también vale.</li><li><strong>Si hay silencio, no pasa nada.</strong> Sacan otra carta y siguen jugando.</li></ul></div>
+</div></section>
+
+<section id="pilares" style="padding-top:0"><div class="wrap"><h2>Nuestros <span>pilares</span></h2><div class="grid3">
+<article class="card pilar"><div class="ico">🎲</div><h3>Divertirse, sin presión</h3><p>Es un juego. Si no se ríen un poco, no está funcionando. Lo picante es con humor, no con incomodidad.</p></article>
+<article class="card pilar"><div class="ico">💬</div><h3>Decir lo que uno quiere</h3><p>Animarse a hablar de lo afectivo, lo amoroso, lo sexual o lo sexo-afectivo, con honestidad y sin vergüenza.</p></article>
+<article class="card pilar"><div class="ico">🤝</div><h3>Consentimiento y respeto</h3><p>Todo es voluntario. Se puede pasar, frenar o cambiar de tema. Un “no” es un “no”, y un silencio no es un “sí”.</p></article>
+</div>
+<div class="card" style="padding:22px 26px;margin-top:18px"><h3 style="margin:0 0 8px">Reglas del juego, en una línea cada una</h3><p style="margin:0;color:var(--marron2)">1. Nada es obligatorio. &nbsp; 2. Siempre se puede pasar. &nbsp; 3. Se escucha sin burlarse. &nbsp; 4. Lo que se cuenta queda entre los dos, salvo que acuerden otra cosa. &nbsp; 5. Si algo incomoda, se frena y se cambia de tema. &nbsp; 6. El que se ríe primero, invita el postre (regla opcional).</p></div>
+</div></section>
+
+<section id="mazo" class="mazo-sec"><div class="wrap">
+<div><h2>El mazo de <span>300 preguntas + juego</span></h2><p class="lead">Sacá una carta como si fuera un mazo físico. Empiezan livianas y se van poniendo más íntimas, más picarescas, más insólitas y más creativas. Ustedes eligen hasta dónde llegar.</p></div>
+
+<div style="margin-top:22px"><strong>🎮 Modo de juego:</strong></div>
+<div class="filtros" role="group" aria-label="Modo de juego">
+<button class="modo activo" data-modo="Todo" type="button">🎲 Todo · 300</button>
+<button class="modo" data-modo="Tranqui" type="button">😌 Tranqui · 120</button>
+<button class="modo" data-modo="Picante" type="button">🔥 Picante · 100</button>
+<button class="modo" data-modo="Caos" type="button">🌪️ Caos · 100</button>
+</div>
+
+<details class="temas" id="temas"><summary id="temasTitulo">🗂️ O elegí un tema</summary>
+<div class="filtros" role="group" aria-label="Filtrar por categoría">
+<button class="filtro activo" data-filtro="Todas" type="button">Todas</button>
+<button class="filtro" data-filtro="Primeras citas" type="button">Primeras citas · 20</button>
+<button class="filtro" data-filtro="Atracción y deseo" type="button">Atracción y deseo · 20</button>
+<button class="filtro" data-filtro="Intimidad emocional" type="button">Intimidad emocional · 20</button>
+<button class="filtro" data-filtro="Sexo, placer y consentimiento" type="button">Sexo, placer y consentimiento · 20</button>
+<button class="filtro" data-filtro="Lo que buscamos" type="button">Lo que buscamos · 20</button>
+<button class="filtro" data-filtro="Picarescas y atrevidas" type="button">Picarescas · 20</button>
+<button class="filtro" data-filtro="Graciosas e insólitas" type="button">Graciosas e insólitas · 20</button>
+<button class="filtro" data-filtro="Extrañas y disruptivas" type="button">Extrañas y disruptivas · 20</button>
+<button class="filtro" data-filtro="¿Qué pasaría si...?" type="button">¿Qué pasaría si...? · 20</button>
+<button class="filtro" data-filtro="Retos y juego" type="button">Retos y juego · 20</button>
+<button class="filtro" data-filtro="Confesiones y secretos" type="button">Confesiones · 20</button>
+<button class="filtro" data-filtro="Fantasías, deseos y gustos" type="button">Fantasías y deseos · 20</button>
+<button class="filtro" data-filtro="Dilemas: elegí una" type="button">Dilemas · 20</button>
+<button class="filtro" data-filtro="Vida real, manías y rutinas" type="button">Vida real · 20</button>
+<button class="filtro" data-filtro="Si esto sigue..." type="button">Si esto sigue... · 20</button>
+</div>
+</details>
+
+<div class="carta-wrap">
+<div class="carta" aria-live="polite"><span class="carta-cat" id="cartaCat">Para empezar</span><p class="carta-pregunta" id="cartaTexto">¿Listos? Sacá la primera carta y que la charla fluya sola.</p><p class="carta-ayuda" id="cartaAyuda">Cuando quieras, apretá “Carta al azar”. No hay respuestas correctas.</p></div>
+<p class="contador" id="contador">Todavía no usaste ninguna pregunta · Quedan 300</p>
+<p class="siempre"><span>Siempre se puede pasar.</span></p>
+<div class="acciones">
+<button class="btn btn-primary btn-large" id="btnAzar" type="button">🎴 Carta al azar</button>
+<button class="btn btn-ghost btn-large" id="btnDado" type="button">🎲 Tirar el dado</button>
+<button class="btn btn-ghost btn-large" id="btnReto" type="button">⚡ Reto relámpago</button>
+<button class="btn btn-ghost btn-large" id="btnGuardar" type="button">💾 Guardar partida</button>
+<button class="btn btn-sec btn-large" id="btnReiniciar" type="button">↺ Reiniciar todo</button>
+</div>
+<div class="dado-box" id="dadoBox"><div>🎲 <span id="dadoTexto"></span></div><p style="margin:8px 0 0;color:var(--marron2);font-size:15px">Si no te gusta el dado, lo volvés a tirar. Todo es voluntario.</p></div>
+<div class="reaccion" aria-label="Cómo estuvo la respuesta">
+<button type="button" id="btnConecto">❤️ Nos conectó +15</button>
+<button type="button" id="btnRisa">😂 Nos hizo reír +10</button>
+<button type="button" id="btnTemperatura">🔥 Subió la temperatura +15</button>
+<button type="button" id="btnPasar">Pasar →</button>
+</div>
+<div class="gamebar" aria-live="polite">
+<div class="game-top"><strong>🔥 Química de la cita</strong><span><span class="chip" id="chipTurno">Turno: Vos</span> <span class="chip" id="chipRacha">Racha: 0</span> <span class="chip" id="chipPuntos">Puntos: 0</span></span></div>
+<div class="bar"><div class="bar-fill" id="barraQuimica"></div></div>
+<div class="nivel" id="nivelTexto">Nivel 1 · Rompehielo — Recién empiezan. Tranqui, sin apuro.</div>
+</div>
+
+<div class="agotado" id="agotado" style="display:none"><h3 style="margin:0 0 8px">Se terminaron las preguntas de este tema ✨</h3><p style="margin:0 0 14px;color:var(--marron2)">Recorrieron todo el mazo. Pueden cambiar de tema, cambiar de modo o reiniciar para volver a empezar.</p><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="btn btn-primary" type="button" onclick="document.getElementById('mazo').scrollIntoView({behavior:'smooth'})">Cambiar de tema</button><button class="btn btn-sec" type="button" id="btnReiniciar2">Reiniciar el juego</button></div></div>
+</div>
+</div></section>
+
+<section id="imprimir"><div class="wrap two">
+<article class="card box"><h2>Descarga <span>gratuita</span></h2><p>Un recurso libre para conversar mejor, sin costo.</p><p style="font-size:16px">Imprimí las 300 tarjetas, recortalas y llevalas a la cita. También podés guardarlas como PDF desde la ventana de impresión.</p><button class="btn btn-primary btn-large" type="button" onclick="window.print()">🖨️ Imprimí tu mazo</button><p style="font-size:14px;margin-top:12px">Se imprimen solo las 300 tarjetas, sin botones ni menús.</p></article>
+<article class="card box" id="compartir"><h2>Una buena conversación merece ser <span>compartida.</span></h2><p>Quizás estas preguntas también puedan ayudar a otra persona a animarse a hablar de lo que siente y lo que desea. Compartí la propuesta.</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn btn-primary btn-large" id="btnWhatsApp" type="button">💬 Compartir por WhatsApp</button><button class="btn btn-ghost btn-large" id="btnCopiar" type="button">📋 Copiar mensaje</button></div><p id="avisoCompartir" class="aviso" role="status" style="margin-top:14px">Mensaje copiado ✅ Ya lo podés pegar en WhatsApp.</p></article>
+</div></section>
+</main>
+<footer><div class="wrap"><strong>Creado por Federico DOMINGO | La Rioja, Argentina</strong><br>Juego para personas adultas. Hecho para conversar en persona, no para quedarse en la pantalla.</div></footer>
+</div>
+<section class="print-only" aria-hidden="true"><h1>300 preguntas para una cita que valga la pena</h1><p>Recortá por el borde. Sacá una carta, leela en voz alta y conversen sin apuro. Siempre se puede pasar. Todo es voluntario.</p><div class="print-grid" id="printGrid"></div><div class="print-footer">Creado por Federico DOMINGO | La Rioja, Argentina</div></section>
+<script>
+const PREGUNTAS = [
+/* 1 Primeras citas - 20 */
+{cat:"Primeras citas",t:"¿Cómo te gusta que sea una primera cita ideal, sin pensar en plata ni en lugares caros?"},
+{cat:"Primeras citas",t:"¿Qué te pone nervioso/a en una primera cita, aunque no lo demuestres?"},
+{cat:"Primeras citas",t:"¿Qué detalle chiquito te hace pensar «esta persona me cae bien»?"},
+{cat:"Primeras citas",t:"¿Preferís que la primera cita sea corta y tranqui o larga y sin apuro? ¿Por qué?"},
+{cat:"Primeras citas",t:"¿Qué tema te aburre cuando aparece en una primera cita?"},
+{cat:"Primeras citas",t:"¿Qué te gusta que te pregunten en una primera cita?"},
+{cat:"Primeras citas",t:"¿Qué cosa te da vergüenza admitir que te gusta hacer en una cita?"},
+{cat:"Primeras citas",t:"¿Cómo te das cuenta de que la estás pasando bien con alguien?"},
+{cat:"Primeras citas",t:"¿Qué hacés cuando hay un silencio incómodo? ¿Te reís, lo rompés, lo disfrutás?"},
+{cat:"Primeras citas",t:"¿Qué lugar te parece el mejor para conocerse sin presiones?"},
+{cat:"Primeras citas",t:"¿Te gusta que te escriban después de la cita? ¿Qué mensaje te alegraría recibir?"},
+{cat:"Primeras citas",t:"¿Qué fue lo más lindo que te dijeron alguna vez en una primera cita?"},
+{cat:"Primeras citas",t:"¿Qué te hace decidir si querés una segunda cita?"},
+{cat:"Primeras citas",t:"¿Qué manía o costumbre tuya aparece sí o sí cuando te gusta alguien?"},
+{cat:"Primeras citas",t:"¿Preferís que te digan las cosas de frente o que te las vayan insinuando de a poco?"},
+{cat:"Primeras citas",t:"¿Qué te gustaría que alguien sepa de vos desde el principio, sin vueltas?"},
+{cat:"Primeras citas",t:"¿Cómo te gusta coquetear? ¿Sos más de mirar, de hablar, de reírte, de hacer chistes?"},
+{cat:"Primeras citas",t:"¿Qué cita recordás con cariño aunque no haya seguido nada después?"},
+{cat:"Primeras citas",t:"¿Qué cosa te hace sentir en confianza rápido con alguien que recién conocés?"},
+{cat:"Primeras citas",t:"Si esta fuera nuestra primera cita y pudieras elegir cómo sigue la noche, ¿qué elegirías?"},
+/* 2 Atracción y deseo */
+{cat:"Atracción y deseo",t:"¿Qué es lo primero que te atrae de alguien, más allá de lo físico?"},
+{cat:"Atracción y deseo",t:"¿Qué gesto o forma de hablar te resulta irresistible?"},
+{cat:"Atracción y deseo",t:"¿Te atrae más lo misterioso o lo que se muestra tal cual es?"},
+{cat:"Atracción y deseo",t:"¿Cómo te das cuenta de que alguien te gusta de verdad y no es solo curiosidad?"},
+{cat:"Atracción y deseo",t:"¿Qué te pasa en el cuerpo cuando alguien te gusta mucho? ¿Nervios, risa, mariposas?"},
+{cat:"Atracción y deseo",t:"¿Te gusta que te piropeen? ¿Qué tipo de piropo sí y cuál no?"},
+{cat:"Atracción y deseo",t:"¿Qué cosa te enciende la curiosidad por alguien?"},
+{cat:"Atracción y deseo",t:"¿Preferís que la atracción se vaya construyendo de a poco o que sea flechazo?"},
+{cat:"Atracción y deseo",t:"¿Qué te hace sentir deseado/a, sin que tenga que ver con lo sexual?"},
+{cat:"Atracción y deseo",t:"¿Qué parte de tu personalidad te gusta mostrar cuando querés conquistar?"},
+{cat:"Atracción y deseo",t:"¿Te gusta tomar la iniciativa o preferís que te busquen?"},
+{cat:"Atracción y deseo",t:"¿Qué te pasa cuando hay química pero todavía no pasó nada?"},
+{cat:"Atracción y deseo",t:"¿Hay algo que te resulte atractivo y que te dé un poco de vergüenza admitir?"},
+{cat:"Atracción y deseo",t:"¿Qué diferencia hay para vos entre que alguien te guste y que lo desees?"},
+{cat:"Atracción y deseo",t:"¿Qué música, olor o lugar te pone en clima de cita?"},
+{cat:"Atracción y deseo",t:"¿Cómo te gusta que te miren cuando te están seduciendo?"},
+{cat:"Atracción y deseo",t:"¿Qué te hace perder un poco el control, en el buen sentido?"},
+{cat:"Atracción y deseo",t:"¿Te gusta que te digan directamente que les gustás, o preferís darte cuenta solo/a?"},
+{cat:"Atracción y deseo",t:"¿Qué te atrae de alguien que no se ve a simple vista?"},
+{cat:"Atracción y deseo",t:"Si tuvieras que describir qué te está atrayendo de mí en este momento, ¿qué dirías?"},
+/* 3 Intimidad emocional */
+{cat:"Intimidad emocional",t:"¿Qué te cuesta más contar cuando recién conocés a alguien?"},
+{cat:"Intimidad emocional",t:"¿Qué necesitás para sentirte en confianza con alguien?"},
+{cat:"Intimidad emocional",t:"¿Cómo te gusta que te cuiden cuando estás bajón?"},
+{cat:"Intimidad emocional",t:"¿Qué te hace sentir que alguien te está escuchando de verdad?"},
+{cat:"Intimidad emocional",t:"¿Qué parte de tu historia te gustaría contar, pero todavía no te animaste?"},
+{cat:"Intimidad emocional",t:"¿Cómo demostrás cariño cuando te importa alguien?"},
+{cat:"Intimidad emocional",t:"¿Cómo te gusta que te demuestren cariño?"},
+{cat:"Intimidad emocional",t:"¿Qué te hace sentir que podés ser vos mismo/a con alguien?"},
+{cat:"Intimidad emocional",t:"¿Qué herida o aprendizaje de vínculos pasados te acompaña todavía?"},
+{cat:"Intimidad emocional",t:"¿Qué te da miedo cuando te empezás a enganchar con alguien?"},
+{cat:"Intimidad emocional",t:"¿Qué necesitás que el otro entienda de vos para no malinterpretarte?"},
+{cat:"Intimidad emocional",t:"¿Qué cosa chiquita te hace sentir muy querido/a?"},
+{cat:"Intimidad emocional",t:"¿Cómo reaccionás cuando alguien te gusta mucho y no sabés si es mutuo?"},
+{cat:"Intimidad emocional",t:"¿Qué te gustaría que alguien te pregunte para conocerte mejor?"},
+{cat:"Intimidad emocional",t:"¿Qué lugar ocupa la ternura en tus vínculos?"},
+{cat:"Intimidad emocional",t:"¿Qué hacés cuando te sentís vulnerable frente a alguien que te gusta?"},
+{cat:"Intimidad emocional",t:"¿Qué te hace sentir que hay confianza, aunque recién se conozcan?"},
+{cat:"Intimidad emocional",t:"¿Qué te gustaría que pase entre nosotros, más allá de lo físico?"},
+{cat:"Intimidad emocional",t:"¿Qué aprendiste de vos en tu último vínculo importante?"},
+{cat:"Intimidad emocional",t:"¿Qué te gustaría que sintamos los dos después de esta charla?"},
+/* 4 Sexo, placer y consentimiento */
+{cat:"Sexo, placer y consentimiento",t:"¿Qué tan cómodo/a te sentís hablando de sexo con alguien que recién conocés?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué te ayuda a sentirte cómodo/a y seguro/a en un encuentro íntimo?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué es lo primero que necesitás que el otro sepa sobre tus límites?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Cómo te gusta que te digan que no quieren algo? ¿Y cómo decís vos que no?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué te parece más importante en la intimidad: la química, la comunicación o la confianza?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué te da placer más allá de lo sexual? ¿Caricias, miradas, charlas, risas?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Cómo te gusta que te pregunten si querés avanzar o frenar?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué cosa te hace sentir deseado/a y respetado/a al mismo tiempo?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué te gustaría probar alguna vez, si hubiera confianza y ganas de los dos? Sin obligación de contar detalles."},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué fantasía te da curiosidad, aunque sea solo para charlarla, no para hacerla?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué no te gusta nada en un encuentro íntimo, y preferís decirlo desde el principio?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Cómo te das cuenta de que el otro la está pasando bien?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué te parece sexy sin que sea explícito?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué rol te gusta tener: más de proponer, de dejarte llevar, o ir turnándose?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué te hace sentir que hay consentimiento de verdad, no solo un «bueno, dale»?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué te gustaría que pase después de un encuentro íntimo? ¿Charlar, dormir, comer algo, irse?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué te da vergüenza pedir, aunque sepas que te gustaría?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué importancia le das a hablar de protección y cuidados antes de que pase algo?"},
+{cat:"Sexo, placer y consentimiento",t:"¿Qué cosa te hace sentir que la intimidad fue linda, aunque no haya sido perfecta?"},
+{cat:"Sexo, placer y consentimiento",t:"Si pudiéramos poner nuestras reglas para un encuentro entre nosotros, ¿cuáles pondrías vos?"},
+/* 5 Lo que buscamos */
+{cat:"Lo que buscamos",t:"¿Qué estás buscando en este momento de tu vida, sin que sea una etiqueta?"},
+{cat:"Lo que buscamos",t:"¿Qué te gustaría que surja de esto, aunque no lo sepas todavía?"},
+{cat:"Lo que buscamos",t:"¿Te abriste a conocer a alguien para algo serio, para algo tranqui, o para ver qué pasa?"},
+{cat:"Lo que buscamos",t:"¿Qué te gustaría que no se malinterprete de vos en esta etapa?"},
+{cat:"Lo que buscamos",t:"¿Qué te hace seguir hablando con alguien después de la primera vez?"},
+{cat:"Lo que buscamos",t:"¿Qué cosa te entusiasma de conocer a alguien nuevo?"},
+{cat:"Lo que buscamos",t:"¿Qué te gustaría decirme y todavía no te animaste?"},
+{cat:"Lo que buscamos",t:"¿Qué te haría decir «che, esto me gusta, quiero seguir viéndonos»?"},
+{cat:"Lo que buscamos",t:"¿Qué no estás buscando ahora, y preferís decirlo con honestidad?"},
+{cat:"Lo que buscamos",t:"¿Cómo te gusta manejar la exclusividad, o la no exclusividad, al principio?"},
+{cat:"Lo que buscamos",t:"¿Qué te gustaría que hagamos en una segunda cita, si la hay?"},
+{cat:"Lo que buscamos",t:"¿Qué te da miedo que el otro piense de vos si decís lo que realmente querés?"},
+{cat:"Lo que buscamos",t:"¿Qué sería para vos una noche ideal, entre nosotros, sin expectativas?"},
+{cat:"Lo que buscamos",t:"¿Qué te gustaría que recordemos de esta charla?"},
+{cat:"Lo que buscamos",t:"¿Qué pregunta te gustaría que te haga y nadie te hizo?"},
+{cat:"Lo que buscamos",t:"¿Qué te hace sentir que esto podría ser algo más que una cita?"},
+{cat:"Lo que buscamos",t:"¿Qué te gustaría que pase si hay ganas de los dos, y qué si no las hay?"},
+{cat:"Lo que buscamos",t:"¿Qué te gustaría que nos digamos con total honestidad, aunque sea incómodo?"},
+{cat:"Lo que buscamos",t:"Si mañana me escribieras, ¿qué me escribirías?"},
+{cat:"Lo que buscamos",t:"¿Qué te gustaría que te diga yo ahora, sin vueltas?"},
+/* 6 Picarescas y atrevidas */
+{cat:"Picarescas y atrevidas",t:"¿Qué parte de tu cita te gustaría que se repita en cámara lenta?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué te haría decir «uy, me estás tentando»?"},
+{cat:"Picarescas y atrevidas",t:"¿Sos de los que tiran indirectas o de los que van al frente?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué mensaje de madrugada te haría sonreír en vez de bloquear?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué harías si te digo que me gustás y me quedo mirándote sin decir más nada?"},
+{cat:"Picarescas y atrevidas",t:"¿Te animarías a coquetearme ahora mismo, sin reírte?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué es lo más atrevido que hiciste alguna vez en una cita?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué te gusta que te susurren al oído?"},
+{cat:"Picarescas y atrevidas",t:"¿Preferís que te seduzcan con palabras, con miradas o con contacto?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué prenda mía te está distrayendo más de lo que admitís?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué harías si nos quedamos solos en un ascensor por 5 minutos?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué te pasa si te toco la mano ahora mismo?"},
+{cat:"Picarescas y atrevidas",t:"¿Te gusta que te provoquen o que te den todo servido?"},
+{cat:"Picarescas y atrevidas",t:"¿Cuál es tu mejor técnica para robar un beso sin que se note que lo planeaste?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué cosa mía te dan ganas de conocer más de cerca?"},
+{cat:"Picarescas y atrevidas",t:"¿Te animás a decirme algo picante, pero con elegancia?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué lugar poco común te daría curiosidad para una cita?"},
+{cat:"Picarescas y atrevidas",t:"¿Sos más de beso lento o de beso que se va de las manos?"},
+{cat:"Picarescas y atrevidas",t:"¿Qué harías si te pido que no me mires así porque me desconcentrás?"},
+{cat:"Picarescas y atrevidas",t:"Si tuvieras que conquistarme en una sola frase, ¿cuál sería?"},
+/* 7 Graciosas e insólitas */
+{cat:"Graciosas e insólitas",t:"¿Cuál fue tu peor cita de la historia? ¿La contás como tragedia o comedia?"},
+{cat:"Graciosas e insólitas",t:"¿Qué cosa ridícula hiciste por alguien que te gustaba?"},
+{cat:"Graciosas e insólitas",t:"¿Qué apodo ridículo me pondrías si fueras mi amigo/a de la primaria?"},
+{cat:"Graciosas e insólitas",t:"¿Qué comida jamás pedirías en una primera cita por miedo a mancharte?"},
+{cat:"Graciosas e insólitas",t:"¿Cuál es tu talento inútil que nadie sabe y que me haría reír?"},
+{cat:"Graciosas e insólitas",t:"¿Qué harías si en medio de la cita se te cae todo el plato encima?"},
+{cat:"Graciosas e insólitas",t:"¿Qué mentira piadosa dijiste alguna vez para zafar de una cita aburrida?"},
+{cat:"Graciosas e insólitas",t:"¿Qué baile harías si sonara tu canción favorita justo ahora?"},
+{cat:"Graciosas e insólitas",t:"¿Qué personaje de película serías en una cita?"},
+{cat:"Graciosas e insólitas",t:"¿Qué cosa te da vergüenza ajena en las citas de otros?"},
+{cat:"Graciosas e insólitas",t:"¿Cuál es tu peor piropo recibido? ¿Lo repetís con voz de locutor?"},
+{cat:"Graciosas e insólitas",t:"Si fueras un sabor de helado, ¿cuál serías y por qué?"},
+{cat:"Graciosas e insólitas",t:"¿Qué harías si tu ex aparece justo ahora en este mismo lugar?"},
+{cat:"Graciosas e insólitas",t:"¿Qué cosa harías en una cita que tu mamá jamás aprobaría?"},
+{cat:"Graciosas e insólitas",t:"¿Qué animal serías cuando te gusta alguien? ¿Gato, perro, loro?"},
+{cat:"Graciosas e insólitas",t:"¿Qué es lo más insólito que te pasó en una app de citas?"},
+{cat:"Graciosas e insólitas",t:"¿Te animás a imitarme por 10 segundos? ¿Yo te imito a vos?"},
+{cat:"Graciosas e insólitas",t:"¿Qué título le pondrías a esta cita si fuera una película?"},
+{cat:"Graciosas e insólitas",t:"¿Qué harías si te digo que ronco, que hablo dormido/a y que me río de mis propios chistes?"},
+{cat:"Graciosas e insólitas",t:"¿Qué cosa absurda te haría decir «sí, quiero una segunda cita»?"},
+/* 8 Extrañas y disruptivas */
+{cat:"Extrañas y disruptivas",t:"¿Qué pregunta jamás te hicieron en una cita y te gustaría que te hagan?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué cosa de vos rompería todos los prejuicios que alguien puede tener al verte?"},
+{cat:"Extrañas y disruptivas",t:"Si pudieras borrar un recuerdo de una cita, ¿cuál borrarías y cuál guardarías para siempre?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué te gustaría que la gente entienda de vos y nunca entiende?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué harías si te digo que no creo en el amor romántico? ¿Te asusta o te intriga?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué opinás de las relaciones abiertas, sin que sea un sí o un no definitivo?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué es lo más raro que te atrae de alguien?"},
+{cat:"Extrañas y disruptivas",t:"Si pudieras ver 10 segundos de nuestro futuro juntos, ¿los verías o preferís no saber?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué cosa socialmente incorrecta te parece en realidad bastante lógica?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué harías si esta cita fuera la última cita de tu vida? ¿Cambiarías algo?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué parte de tu vida amorosa te da vergüenza contar, pero te liberaría contarla?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué creés que la gente finge en las citas y vos ya no querés fingir?"},
+{cat:"Extrañas y disruptivas",t:"Si tuvieras que elegir entre pasión intensa por un mes o cariño tranquilo por años, ¿qué elegirías hoy?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué te enseñó una cita horrible que ninguna cita linda te enseñó?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué cosa te gustaría que pase en esta cita que nunca pasó en ninguna otra?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué harías si te digo que no quiero nada serio, pero quiero todo con vos?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué pregunta te da miedo responder y por eso mismo querés responderla?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué romperías de las reglas no escritas de las citas?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué te pasaría si te enamorás de alguien que no es tu tipo para nada?"},
+{cat:"Extrañas y disruptivas",t:"¿Qué cosa de vos mismo/a descubriste gracias a alguien que te gustó?"},
+/* 9 ¿Qué pasaría si...? */
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si nos quedamos sin celular por 24 horas, solo vos y yo?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si nos vamos de viaje mañana mismo, sin planear nada? ¿A dónde irías?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si tuviéramos que vivir juntos una semana en una cabaña sin internet?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si yo te invito a desayunar mañana? ¿Qué me pedís?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si nos besamos ahora y resulta ser el mejor beso del año?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si nos encontramos en otra vida, en otro cuerpo, en otro tiempo?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si esta cita fuera un reality y nos estuvieran filmando? ¿Qué harías para la cámara?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si tuvieras que presentarme a tus amigos esta misma noche?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si nos intercambiamos los celulares por 5 minutos? ¿Qué encontraría?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si te digo que quiero verte todos los días esta semana?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si nos vamos a bailar ahora mismo, sin cambiarte de ropa?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si te pido que me enseñes algo que solo vos sabés hacer?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si mañana me levanto y soy tu pareja oficial? ¿Qué cambiaría?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si nos escapamos de acá y nos reímos en la esquina? (Es chiste, pagamos antes)"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si te propongo un juego: el que se ríe primero, invita el postre?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si nos tatuamos algo chiquito que recuerde esta cita? ¿Qué sería?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si tuviéramos que inventar nuestro propio idioma para hablarnos?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si esta noche no termina y seguimos charlando hasta que salga el sol?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si te digo que quiero conocerte sin apuro, pero con muchas ganas?"},
+{cat:"¿Qué pasaría si...?",t:"¿Qué pasaría si esta pregunta es la última y después tenemos que decidir si nos besamos o nos abrazamos?"},
+/* 10 Retos y juego */
+{cat:"Retos y juego",t:"Reto: Decime un piropo inventado por vos, sin copiar ninguno conocido."},
+{cat:"Retos y juego",t:"Reto: Mirame a los ojos 10 segundos sin reírte. Si te reís, me contás un secreto."},
+{cat:"Retos y juego",t:"Reto: Imitá cómo creés que yo hablo cuando me gusta alguien."},
+{cat:"Retos y juego",t:"Reto: Elegí una canción y cantá el estribillo como si me la dedicaras."},
+{cat:"Retos y juego",t:"Reto: Describime usando solo 3 palabras, pero que ninguna sea lindo/a."},
+{cat:"Retos y juego",t:"Reto: Escribí en mi mano una palabra que te gustaría decirme y no te animás."},
+{cat:"Retos y juego",t:"Reto: Contame un secreto chiquito, de esos que no le contás a nadie en una primera cita."},
+{cat:"Retos y juego",t:"Reto: Hacé un brindis por nosotros, aunque todavía no sepamos qué somos."},
+{cat:"Retos y juego",t:"Reto: Decí en voz baja algo que solo yo tenga que escuchar."},
+{cat:"Retos y juego",t:"Reto: Mostrame tu foto más ridícula del celular y contame la historia."},
+{cat:"Retos y juego",t:"Reto: Bailá 10 segundos sin música, como si sonara tu tema favorito."},
+{cat:"Retos y juego",t:"Reto: Inventá un apodo para mí que solo vos puedas usar."},
+{cat:"Retos y juego",t:"Reto: Decime algo que te dé vergüenza admitir, pero con cara seria."},
+{cat:"Retos y juego",t:"Reto: Elegí: ¿me das un abrazo largo o me das la mano por 1 minuto?"},
+{cat:"Retos y juego",t:"Reto: Contame con mímica algo que te gustaría hacer en una próxima cita."},
+{cat:"Retos y juego",t:"Reto: Decí mi nombre de la forma más seductora que te salga, sin reírte."},
+{cat:"Retos y juego",t:"Reto: Hacé una lista mental de 3 cosas que te gustaron de esta cita y decí solo la número 2."},
+{cat:"Retos y juego",t:"Reto: Si tuvieras que robarme un beso en este momento, ¿cómo lo harías? Contalo, no lo hagas si no querés."},
+{cat:"Retos y juego",t:"Reto: Proponé la próxima cita acá mismo, con día, lugar y excusa."},
+{cat:"Retos y juego",t:"Reto: Decime «quiero verte de nuevo» de la forma más original que se te ocurra."},
+/* 11 Confesiones y secretos */
+{cat:"Confesiones y secretos",t:"¿Qué secreto chiquito tenés que nunca le contaste a nadie en una cita?"},
+{cat:"Confesiones y secretos",t:"¿Qué cosa hiciste por amor que todavía te da vergüenza contar?"},
+{cat:"Confesiones y secretos",t:"¿Cuál es tu placer culposo que nadie sospecharía?"},
+{cat:"Confesiones y secretos",t:"¿Qué mentirita dijiste alguna vez para gustarle a alguien?"},
+{cat:"Confesiones y secretos",t:"¿Qué es lo primero que mirás de alguien que te gusta?"},
+{cat:"Confesiones y secretos",t:"¿Qué mensaje escribiste y nunca mandaste?"},
+{cat:"Confesiones y secretos",t:"¿Qué cosa te da miedo que descubra de vos alguien que te gusta?"},
+{cat:"Confesiones y secretos",t:"¿Cuál fue tu momento más patético tratando de conquistar a alguien?"},
+{cat:"Confesiones y secretos",t:"¿Qué cosa hacés cuando estás solo/a y que te morirías si alguien te ve?"},
+{cat:"Confesiones y secretos",t:"¿Qué secreto de tu adolescencia todavía te hace reír?"},
+{cat:"Confesiones y secretos",t:"¿Qué te gustaría confesarme ahora, aunque sea algo chiquito?"},
+{cat:"Confesiones y secretos",t:"¿Qué cosa te arrepentís de no haber dicho en su momento?"},
+{cat:"Confesiones y secretos",t:"¿Qué es lo más cursi que hiciste por alguien?"},
+{cat:"Confesiones y secretos",t:"¿Qué fantasía de película romántica te gustaría vivir, aunque sea una vez?"},
+{cat:"Confesiones y secretos",t:"¿Qué cosa de tu pasado amoroso te gustaría borrar de tu historial?"},
+{cat:"Confesiones y secretos",t:"¿Qué te cuesta admitir que necesitás en un vínculo?"},
+{cat:"Confesiones y secretos",t:"¿Qué cosa te pone celoso/a aunque digas que no sos celoso/a?"},
+{cat:"Confesiones y secretos",t:"¿Qué es lo más loco que buscaste por alguien que te gustaba?"},
+{cat:"Confesiones y secretos",t:"¿Qué confesión te gustaría escuchar de mí ahora?"},
+{cat:"Confesiones y secretos",t:"Si tuvieras que confesarme algo antes de que termine la cita, ¿qué sería?"},
+/* 12 Fantasías, deseos y gustos */
+{cat:"Fantasías, deseos y gustos",t:"¿Qué fantasía tenés que nunca contaste porque te daba vergüenza?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué escenario te parece más romántico: playa, montaña, ciudad de noche o casa con lluvia?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué te gustaría que te hagan sentir, más que que te hagan?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué tipo de caricia te gusta más: suave, intensa, juguetona o sorpresiva?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué música te gustaría que suene en un encuentro íntimo?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué lugar soñado elegirías para una noche inolvidable?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué te da más placer: que te miren, que te hablen, que te toquen o que te sorprendan?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué deseo tenés guardado desde hace tiempo y todavía no cumpliste?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué cosa te gustaría que pase despacito, sin apuro?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué te imaginás cuando pensás en una noche ideal con alguien que te gusta?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué palabra o frase te gusta que te digan en un momento íntimo?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué te gustaría explorar si hubiera confianza total y cero juicio?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué te parece más excitante: lo prohibido, lo inesperado o lo tierno?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué fantasía es solo para imaginar y no para hacer, y te gusta igual?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué detalle te hace sentir que el deseo es mutuo?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué te gustaría que te pidan, en vez de que lo adivines?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué cosa te gustaría probar en una cita, aunque sea solo una vez?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué te gustaría que pase después de un beso muy bueno?"},
+{cat:"Fantasías, deseos y gustos",t:"¿Qué deseo te gustaría cumplir con alguien que recién conocés, si todo sale bien?"},
+{cat:"Fantasías, deseos y gustos",t:"Si pudieras pedir un deseo para esta noche, sin límites, ¿qué pedirías?"},
+/* 13 Dilemas: elegí una */
+{cat:"Dilemas: elegí una",t:"¿Preferís beso en la primera cita o esperar a la segunda?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís cita de día o cita de noche?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que te conquisten con humor o con misterio?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís amor intenso y corto o cariño tranqui y largo?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que te escriban todos los días o que te dejen extrañar?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís dormir abrazados o cada uno en su lado?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que te digan «te quiero» rápido o que te lo demuestren sin decirlo?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís una cita cara y planeada o una cita improvisada y barata?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que el otro tome la iniciativa o tomarla vos?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que el deseo venga con amor o que el amor venga después del deseo?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que te celén un poquito o que no te celén nada?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís conocer a la familia rápido o tardar mucho?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que te sorprendan o que te pregunten todo?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís una relación abierta o cerrada? ¿Por qué hoy?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que te manden foto o audio cuando te extrañan?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís pelear y arreglarlo en el momento o dormir y hablar mañana?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que tu pareja sea tu mejor amigo/a o tu mayor tentación?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís un finde de serie y cama o un finde de viaje y aventura?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que te digan la verdad aunque duela o que te cuiden con mentiras?"},
+{cat:"Dilemas: elegí una",t:"¿Preferís que esta cita termine con un beso o con un «nos vemos mañana»?"},
+/* 14 Vida real, manías y rutinas */
+{cat:"Vida real, manías y rutinas",t:"¿Cómo es tu mañana ideal cuando dormís con alguien?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué manía tenés que tu pareja futura va a tener que bancar?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué cosa de tu rutina no negociarías por nadie?"},
+{cat:"Vida real, manías y rutinas",t:"¿Sos de roncar, hablar dormido/a, robarte la frazada?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué desayuno te gustaría que te preparen?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué cosa de tu casa te da vergüenza mostrar en una primera visita?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué hacés cuando estás aburrido/a y tenés ganas de ver a alguien?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué serie mirarías en bucle con alguien que te gusta?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué cosa te pone de mal humor y que el otro debería saber desde ya?"},
+{cat:"Vida real, manías y rutinas",t:"¿Cómo sos cuando tenés hambre? ¿Se te nota?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué música escuchás cuando estás triste y querés que te abracen?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué olor de tu casa te gusta que quede en la ropa del otro?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué harías si convivimos un finde y me levanto de mal humor?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué cosa doméstica hacés muy bien y cuál horrible?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué te gusta hacer un domingo a la tarde con alguien que querés?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué cosa te hace sentir en casa, aunque no sea tu casa?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué manía mía ya notaste y te hace reír?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué rutina te gustaría inventar con alguien, solo nuestra?"},
+{cat:"Vida real, manías y rutinas",t:"¿Qué cosa de tu vida cotidiana te gustaría compartir con alguien?"},
+{cat:"Vida real, manías y rutinas",t:"Si vivieras conmigo una semana, ¿qué sería lo primero que descubrirías de mí?"},
+/* 15 Si esto sigue... */
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que pase si nos volvemos a ver?"},
+{cat:"Si esto sigue...",t:"¿Cómo te imaginás nuestra segunda cita ideal?"},
+{cat:"Si esto sigue...",t:"¿Qué lugar te gustaría que sea «nuestro lugar»?"},
+{cat:"Si esto sigue...",t:"¿Qué apodo nos pondrías como pareja, si llegamos a serlo?"},
+{cat:"Si esto sigue...",t:"¿Qué cosa te gustaría que hagamos juntos todos los meses?"},
+{cat:"Si esto sigue...",t:"¿Qué viaje te gustaría hacer conmigo algún día?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que aprendamos juntos?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que nunca se pierda de esta primera etapa?"},
+{cat:"Si esto sigue...",t:"¿Cómo te gustaría que nos saludemos cuando nos veamos?"},
+{cat:"Si esto sigue...",t:"¿Qué cosa te gustaría que te escriba cada mañana, si seguimos hablando?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que hagamos la primera vez que nos quedamos a dormir juntos? ¿Película, charla, desayuno?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que celebremos juntos, aunque sea algo chiquito?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que seamos: novios, compañeros, amantes, todo junto?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que pase en un mes si todo sale bien?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que pase en un año?"},
+{cat:"Si esto sigue...",t:"¿Qué te da ilusión de seguir conociéndome?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que me acuerde de vos, siempre?"},
+{cat:"Si esto sigue...",t:"¿Qué cosa te gustaría que nos digamos cuando ya tengamos confianza total?"},
+{cat:"Si esto sigue...",t:"Si esto sigue, ¿qué sería lo primero que le contarías a tus amigos de mí?"},
+{cat:"Si esto sigue...",t:"¿Qué te gustaría que pase ahora mismo, para que esta cita no termine acá?"}
+
+];
+const MODOS={"Todo":null,"Tranqui":["Primeras citas","Intimidad emocional","Graciosas e insólitas","Vida real, manías y rutinas","Si esto sigue...","Lo que buscamos"],"Picante":["Atracción y deseo","Sexo, placer y consentimiento","Picarescas y atrevidas","Fantasías, deseos y gustos","Confesiones y secretos"],"Caos":["Extrañas y disruptivas","¿Qué pasaría si...?","Retos y juego","Dilemas: elegí una","Confesiones y secretos"]};
+const DADOS=["Respondé en 10 segundos, sin pensar demasiado.","Respondé mirando a los ojos, sin reírte.","Respondé con voz de locutor de radio.","Respondé como si fuera un secreto, en voz baja.","Respondé con una sola palabra y después explicala.","Respondé haciendo un brindis antes de contestar.","Respondé como si estuvieras en una entrevista de tele.","Respondé con humor, aunque la pregunta sea seria."];
+let filtroActual="Todas"; let modoActual="Todo"; let mazo=[]; let usadas=0; let actual=null; let totalActual=300;
+let quimica=0; let racha=0; let turno="Vos";
+let hayCarta=false; let retos=[];
+const NIVEL={"Primeras citas":1,"Graciosas e insólitas":1,"Vida real, manías y rutinas":1,"Intimidad emocional":2,"Lo que buscamos":2,"¿Qué pasaría si...?":2,"Dilemas: elegí una":2,"Extrañas y disruptivas":2,"Atracción y deseo":3,"Confesiones y secretos":3,"Retos y juego":3,"Si esto sigue...":3,"Picarescas y atrevidas":4,"Fantasías, deseos y gustos":4,"Sexo, placer y consentimiento":4};
+// Las primeras cartas son livianas; cada 5 cartas se habilita un nivel más
+function elegirCarta(){ const max=1+Math.floor(usadas/5); for(let i=mazo.length-1;i>=0;i--){ if(NIVEL[mazo[i].cat]<=max) return mazo.splice(i,1)[0]; } return mazo.pop(); }
+const BOTONES_PUNTOS=["btnConecto","btnRisa","btnTemperatura"];
+function habilitarPuntos(si){ BOTONES_PUNTOS.forEach(id=>document.getElementById(id).disabled=!si); }
+function nuevaCarta(){ if(hayCarta && BOTONES_PUNTOS.every(id=>!document.getElementById(id).disabled)) racha=0; hayCarta=true; habilitarPuntos(true); }
+const cartaCat=document.getElementById("cartaCat"); const cartaTexto=document.getElementById("cartaTexto"); const cartaAyuda=document.getElementById("cartaAyuda"); const contadorEl=document.getElementById("contador"); const agotadoEl=document.getElementById("agotado");
+const barra=document.getElementById("barraQuimica"); const nivelTexto=document.getElementById("nivelTexto"); const chipTurno=document.getElementById("chipTurno"); const chipRacha=document.getElementById("chipRacha"); const chipPuntos=document.getElementById("chipPuntos");
+function mezclar(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function filtradas(){ if(modoActual!=="Todo" && MODOS[modoActual]){ return PREGUNTAS.filter(p=>MODOS[modoActual].includes(p.cat)); } if(filtroActual!=="Todas"){ return PREGUNTAS.filter(p=>p.cat===filtroActual); } return PREGUNTAS.slice(); }
+function iniciarMazo(){ const f=filtradas(); totalActual=f.length; mazo=mezclar(f.slice()); usadas=0; actual=null; hayCarta=false; retos=[]; habilitarPuntos(false); agotadoEl.style.display="none"; cartaCat.textContent="Para empezar"; cartaTexto.textContent="¿Listos? Sacá la primera carta y que la charla fluya sola."; cartaAyuda.textContent="Cuando quieras, apretá “Carta al azar”. No hay respuestas correctas."; actualizarContador(); }
+function actualizarContador(){ const quedan=totalActual-usadas; contadorEl.textContent=(usadas===0? "Todavía no usaste ninguna pregunta · Quedan "+totalActual : "Usaste "+usadas+" de "+totalActual+" · Quedan "+quedan); }
+function nivelDe(q){ if(q>=80) return "Nivel 5 · Cita legendaria — Esto ya no es una cita, es una historia."; if(q>=60) return "Nivel 4 · Se picó — Hay química de sobra. Sigan con cuidado y con ganas."; if(q>=40) return "Nivel 3 · Hay química — Se nota que hay onda."; if(q>=20) return "Nivel 2 · Hay onda — Ya se están soltando."; return "Nivel 1 · Rompehielo — Recién empiezan. Tranqui, sin apuro."; }
+function actualizarJuego(){ barra.style.width=Math.min(100,quimica)+"%"; nivelTexto.textContent=nivelDe(quimica); chipTurno.textContent="Turno: "+turno; chipRacha.textContent="Racha: "+racha; chipPuntos.textContent="Puntos: "+quimica; }
+function sumar(puntos,boton){ if(!hayCarta) return; if(BOTONES_PUNTOS.every(id=>!document.getElementById(id).disabled)) racha++; boton.disabled=true; quimica=Math.min(100,quimica+puntos); actualizarJuego(); }
+function sacarCarta(){ if(mazo.length===0){ actual=null; hayCarta=false; habilitarPuntos(false); cartaCat.textContent="Mazo completo"; cartaTexto.textContent="Recorrieron todas las preguntas de este tema. ¡Qué buena cita!"; cartaAyuda.textContent="Pueden cambiar de tema, cambiar de modo o reiniciar para volver a empezar."; agotadoEl.style.display="block"; actualizarContador(); return; } nuevaCarta(); const c=elegirCarta(); actual=c; usadas++; turno=(usadas%2===1?"Vos":"Yo"); agotadoEl.style.display="none"; cartaCat.textContent=c.cat; cartaTexto.textContent=c.t; cartaAyuda.textContent="Escuchá sin apuro. No hay que responder bien, solo compartir."; actualizarContador(); actualizarJuego(); if(mazo.length===0){ agotadoEl.style.display="block"; } }
+document.querySelectorAll(".filtro").forEach(b=>{ b.addEventListener("click",()=>{ document.querySelectorAll(".filtro").forEach(x=>x.classList.remove("activo")); b.classList.add("activo"); document.querySelectorAll(".modo").forEach(x=>x.classList.remove("activo")); document.querySelector('[data-modo="Todo"]').classList.add("activo"); filtroActual=b.dataset.filtro; modoActual="Todo"; iniciarMazo(); document.getElementById("temas").open=false; document.getElementById("temasTitulo").textContent=filtroActual==="Todas"?"🗂️ O elegí un tema":"🗂️ Tema: "+filtroActual; }); });
+document.querySelectorAll(".modo").forEach(b=>{ b.addEventListener("click",()=>{ document.querySelectorAll(".modo").forEach(x=>x.classList.remove("activo")); b.classList.add("activo"); document.querySelectorAll(".filtro").forEach(x=>x.classList.remove("activo")); document.querySelector('[data-filtro="Todas"]').classList.add("activo"); modoActual=b.dataset.modo; filtroActual="Todas"; iniciarMazo(); document.getElementById("temasTitulo").textContent="🗂️ O elegí un tema"; }); });
+document.getElementById("btnAzar").addEventListener("click",sacarCarta);
+document.getElementById("btnDado").addEventListener("click",()=>{ const d=DADOS[Math.floor(Math.random()*DADOS.length)]; document.getElementById("dadoTexto").textContent=d; document.getElementById("dadoBox").style.display="block"; });
+document.getElementById("btnReto").addEventListener("click",()=>{ if(!retos.length) retos=mezclar(PREGUNTAS.filter(p=>p.cat==="Retos y juego")); const r=retos.pop(); if(actual){ mazo.unshift(actual); usadas--; actual=null; actualizarContador(); } nuevaCarta(); actualizarJuego(); cartaCat.textContent="⚡ Reto relámpago"; cartaTexto.textContent=r.t; cartaAyuda.textContent="Reto voluntario. Si no va, se pasa y se sigue jugando."; });
+function pasarCarta(){ if(actual && mazo.length>0){ mazo.unshift(actual); usadas--; } hayCarta=false; racha=0; actualizarJuego(); sacarCarta(); }
+document.getElementById("btnPasar").addEventListener("click",pasarCarta);
+document.getElementById("btnConecto").addEventListener("click",e=>sumar(15,e.currentTarget));
+document.getElementById("btnRisa").addEventListener("click",e=>sumar(10,e.currentTarget));
+document.getElementById("btnTemperatura").addEventListener("click",e=>sumar(15,e.currentTarget));
+function reiniciar(){ if((usadas||quimica) && !this.dataset.seguro){ const b=this, t=b.textContent; b.dataset.seguro="1"; b.textContent="Tocá de nuevo para reiniciar"; setTimeout(()=>{ delete b.dataset.seguro; b.textContent=t; },3000); return; } delete this.dataset.seguro; if(this.id==="btnReiniciar"){ this.textContent="↺ Reiniciar todo"; try{localStorage.removeItem(CLAVE);}catch(e){} modoActual="Todo"; filtroActual="Todas"; pintarFiltros(); } quimica=0; racha=0; turno="Vos"; actualizarJuego(); document.getElementById("dadoBox").style.display="none"; iniciarMazo(); }
+document.getElementById("btnReiniciar").addEventListener("click",reiniciar);
+document.getElementById("btnReiniciar2").addEventListener("click",reiniciar);
+const grid=document.getElementById("printGrid");
+PREGUNTAS.forEach(p=>{ const d=document.createElement("div"); d.className="print-card"; const b=document.createElement("b"); b.textContent=p.cat; const s=document.createElement("span"); s.textContent=p.t; d.appendChild(b); d.appendChild(s); grid.appendChild(d); });
+const SITIO_URL=""; const URL_COMPARTIR=SITIO_URL || (location.protocol.startsWith("http") ? location.href.split("#")[0] : "");
+const MENSAJE="300 preguntas para una cita que valga la pena. Un juego para divertirse, con preguntas picarescas, graciosas, insólitas y retos. Sacá una carta y animate a hablar de lo que de verdad querés."+(URL_COMPARTIR ? " Mirá la propuesta acá: "+URL_COMPARTIR : "");
+function mostrarAviso(id){ const el=document.getElementById(id); el.style.display="block"; setTimeout(()=>el.style.display="none",3500); }
+async function copiarMensaje(){ try{ await navigator.clipboard.writeText(MENSAJE); mostrarAviso("avisoCompartir"); return true; } catch(e){ const ta=document.createElement("textarea"); ta.value=MENSAJE; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy"); mostrarAviso("avisoCompartir");}catch(_){} ta.remove(); return false; } }
+document.getElementById("btnCopiar").addEventListener("click",copiarMensaje);
+document.getElementById("btnWhatsApp").addEventListener("click",()=>{ window.open("https://wa.me/?text="+encodeURIComponent(MENSAJE),"_blank","noopener"); });
+const CLAVE="citas-partida";
+function pintarFiltros(){ document.querySelectorAll(".modo").forEach(x=>x.classList.toggle("activo",x.dataset.modo===modoActual)); document.querySelectorAll(".filtro").forEach(x=>x.classList.toggle("activo",x.dataset.filtro===filtroActual)); document.getElementById("temasTitulo").textContent=filtroActual==="Todas"?"🗂️ O elegí un tema":"🗂️ Tema: "+filtroActual; }
+function guardar(){ const n=p=>PREGUNTAS.indexOf(p); const datos={modo:modoActual,filtro:filtroActual,total:totalActual,usadas,quimica,racha,turno,hayCarta,mazo:mazo.map(n),actual:n(actual),retos:retos.map(n),reaccionados:BOTONES_PUNTOS.filter(id=>document.getElementById(id).disabled),carta:[cartaCat.textContent,cartaTexto.textContent,cartaAyuda.textContent],agotado:agotadoEl.style.display}; const b=document.getElementById("btnGuardar"); try{ localStorage.setItem(CLAVE,JSON.stringify(datos)); b.textContent="Partida guardada ✅"; }catch(e){ b.textContent="No se pudo guardar"; } setTimeout(()=>b.textContent="💾 Guardar partida",2500); }
+function recuperar(){ try{ const d=JSON.parse(localStorage.getItem(CLAVE)); if(!d) return; const p=i=>PREGUNTAS[i]; if(!d.mazo.every(p)||!d.retos.every(p)) return; modoActual=d.modo; filtroActual=d.filtro; totalActual=d.total; usadas=d.usadas; quimica=d.quimica; racha=d.racha; turno=d.turno; hayCarta=d.hayCarta; mazo=d.mazo.map(p); actual=p(d.actual)||null; retos=d.retos.map(p); habilitarPuntos(d.hayCarta); d.reaccionados.forEach(id=>document.getElementById(id).disabled=true); [cartaCat.textContent,cartaTexto.textContent,cartaAyuda.textContent]=d.carta; agotadoEl.style.display=d.agotado; pintarFiltros(); actualizarContador(); actualizarJuego(); }catch(e){} }
+document.getElementById("btnGuardar").addEventListener("click",guardar);
+const btnTema=document.getElementById("btnTema");
+function iconoTema(){ const o=document.documentElement.dataset.tema==="oscuro"; btnTema.textContent=o?"☀️":"🌙"; btnTema.setAttribute("aria-label",o?"Modo claro":"Modo oscuro"); }
+btnTema.addEventListener("click",()=>{ const o=document.documentElement.dataset.tema!=="oscuro"; document.documentElement.dataset.tema=o?"oscuro":"claro"; try{localStorage.setItem("citas-tema",o?"oscuro":"claro");}catch(e){} iconoTema(); });
+iconoTema();
+iniciarMazo(); actualizarJuego(); recuperar();
+</script>
+</body>
+</html>
